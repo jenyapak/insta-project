@@ -1,0 +1,10 @@
+# Игнорируем автогенерированный код платформ
+android/* linguist-vendored
+ios/* linguist-vendored
+windows/* linguist-vendored
+linux/* linguist-vendored
+macos/* linguist-vendored
+web/* linguist-vendored
+
+# Можно также явно пометить .dart как основной язык
+*.dart linguist-detectable=true
